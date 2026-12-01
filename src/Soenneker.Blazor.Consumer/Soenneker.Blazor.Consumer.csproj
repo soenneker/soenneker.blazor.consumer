@@ -45,7 +45,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Blazor.Consumers.Base" Version="11.0.1287" />
+        <PackageReference Include="Soenneker.Blazor.Consumers.Base" Version="11.0.1288" />
         <PackageReference Include="Soenneker.Responses.FileUpload" Version="11.0.438" />
     </ItemGroup>
 </Project>
